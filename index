@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warrior Centre</title>
+</head>
+<body>
+  <h1>Welcome to the Warrior Centre</h1>
+  <p>Please choose a site:</p>
+  <ul>
+    <li><a href="https://warriormartialarts.co.uk">Warrior Martial Arts</a></li>
+    <li><a href="https://warriorwellnessstudio.co.uk">Warrior Wellness Studio</a></li>
+  </ul>
+</body>
+</html>
